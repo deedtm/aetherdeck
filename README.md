@@ -29,6 +29,8 @@ An ultra-lightweight, borderless **Android TV** launcher (~73 KB APK, zero depen
 
 ## Install & Set as Default Home
 
+Download the latest `AetherDeck.apk` from [Releases](https://github.com/deedtm/aether-deck/releases/latest) (or [build from source](#build-from-source)).
+
 1. Connect over ADB:
    ```bash
    adb connect <TV_IP>:5555
@@ -95,8 +97,9 @@ src/com/aetherdeck/launcher/
 test/
   LocalAdbClientTest.java       # Crypto struct, signature, sanitizer, and mock adbd test
 .github/workflows/ci.yml        # GitHub Actions build & test workflow
+.github/workflows/release.yml   # Automated GitHub Release on v* tags
 ```
 
 ## License
 
-[MIT](LICENSE)
+[GNU GPL v3.0](LICENSE)
