@@ -1,0 +1,155 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">AetherDeck</string>
+    <string name="title_freeze">Заморозка приложений</string>
+    <string name="title_settings">Настройки</string>
+
+    <!-- Главный экран -->
+    <string name="btn_freeze">Заморозка</string>
+    <string name="btn_clean_ram">Очистить ОЗУ</string>
+    <string name="btn_settings">Настройки</string>
+    <string name="btn_refresh">Обновить</string>
+    <string name="btn_back">Назад</string>
+    <string name="section_favorites">Избранное</string>
+    <string name="section_other_apps">Другие приложения</string>
+    <string name="empty_apps">Нет доступных приложений</string>
+    <string name="ram_free_fmt">%1$d МБ свободно</string>
+    <string name="launch_failed_fmt">Не удалось запустить %1$s</string>
+    <string name="ram_cleaned_fmt">Свободно %1$d МБ (+%2$d МБ)</string>
+    <string name="ram_already_clean_fmt">Память уже чистая · %1$d МБ</string>
+    <string name="date_format">EEE, d MMM</string>
+
+    <!-- Меню карточки -->
+    <string name="action_pin">Закрепить в избранном</string>
+    <string name="action_unpin">Убрать из избранного</string>
+    <string name="action_move_left">Сдвинуть влево</string>
+    <string name="action_move_right">Сдвинуть вправо</string>
+    <string name="action_hide">Скрыть с главного экрана</string>
+    <string name="action_force_stop">Остановить сейчас</string>
+    <string name="action_freeze">Заморозить (отключить)</string>
+    <string name="action_app_info">О приложении</string>
+    <string name="action_uninstall">Удалить</string>
+    <string name="toast_hidden">Скрыто (можно вернуть в Настройках)</string>
+    <string name="toast_stopping_fmt">Останавливаю %1$s...</string>
+    <string name="toast_stopped_fmt">Остановлено: %1$s</string>
+    <string name="toast_freezing_fmt">Замораживаю %1$s...</string>
+    <string name="toast_frozen_fmt">Заморожено: %1$s</string>
+
+    <!-- Заморозка приложений -->
+    <string name="tab_disabled_fmt">Отключённые (%1$d)</string>
+    <string name="tab_user_fmt">Мои APK (%1$d)</string>
+    <string name="tab_system_fmt">Системные (%1$d)</string>
+    <string name="freeze_hint">OK — отключить или включить  ·  Удержание OK — доп. действия</string>
+    <string name="freeze_loading">Загружаю список...</string>
+    <string name="freeze_protected">Системный компонент защищён от отключения</string>
+    <string name="freeze_enabling_fmt">Включаю %1$s... (подтвердите отладку на экране ТВ, если появится)</string>
+    <string name="freeze_disabling_fmt">Отключаю %1$s... (подтвердите отладку на экране ТВ, если появится)</string>
+    <string name="freeze_enabled_fmt">Включено: %1$s</string>
+    <string name="freeze_disabled_fmt">Отключено: %1$s</string>
+    <string name="action_launch">Запустить</string>
+    <string name="action_enable_back">Включить обратно</string>
+    <string name="badge_system">система</string>
+    <string name="badge_off">выкл</string>
+    <string name="badge_on">вкл</string>
+
+    <!-- Настройки -->
+    <string name="settings_section_appearance">Внешний вид</string>
+    <string name="settings_section_tv">ТВ и производительность</string>
+    <string name="settings_section_system">Система Android</string>
+
+    <string name="setting_language">Язык</string>
+    <string name="setting_language_desc">Язык интерфейса AetherDeck</string>
+    <string name="lang_system">Системный</string>
+    <string name="lang_en">English</string>
+    <string name="lang_ru">Русский</string>
+
+    <string name="setting_font_scale">Масштаб шрифта</string>
+    <string name="setting_font_scale_desc">Меняет размер текста на всех экранах</string>
+    <string name="font_small">Мелкий</string>
+    <string name="font_normal">Обычный</string>
+    <string name="font_large">Крупный</string>
+    <string name="font_xlarge">Очень крупный</string>
+
+    <string name="setting_grid_cols">Колонок в сетке</string>
+    <string name="setting_grid_cols_desc">Количество приложений в одном ряду</string>
+
+    <string name="setting_tile_size">Размер карточек</string>
+    <string name="setting_tile_size_desc">Компактные вмещают больше приложений</string>
+    <string name="tile_compact">Компактные</string>
+    <string name="tile_medium">Средние</string>
+    <string name="tile_large">Крупные</string>
+
+    <string name="setting_theme">Фон</string>
+    <string name="setting_theme_desc">Оттенок фона под карточками</string>
+    <string name="theme_graphite">Графит</string>
+    <string name="theme_night">Ночь</string>
+    <string name="theme_oled">Чёрный OLED</string>
+    <string name="theme_warm">Тёплый тёмный</string>
+
+    <string name="setting_clock">Часы и дата</string>
+    <string name="setting_clock_desc">Показывать время в шапке</string>
+    <string name="setting_ram">Свободная ОЗУ</string>
+    <string name="setting_ram_desc">Показывать остаток памяти рядом с датой</string>
+    <string name="setting_labels">Подписи под карточками</string>
+    <string name="setting_labels_desc">Показывать названия приложений на главном экране</string>
+    <string name="setting_show_all">Другие приложения</string>
+    <string name="setting_show_all_desc">Показывать остальные APK ниже избранного</string>
+    <string name="setting_hidden">Скрытые приложения</string>
+    <string name="setting_hidden_desc">Вернуть скрытые APK на главный экран</string>
+    <string name="hidden_empty">Скрытых приложений нет</string>
+    <string name="hidden_dialog_title">Скрытые (нажмите, чтобы вернуть)</string>
+    <string name="hidden_restored_fmt">Возвращено: %1$s</string>
+
+    <string name="setting_tv_channels">ТВ-каналы (эфир и входы)</string>
+    <string name="setting_tv_channels_desc">Включаются при запуске и сами замораживаются после выхода</string>
+    <string name="tv_open_label">Открыть</string>
+    <string name="tv_enabling">Включаю ТВ-каналы...</string>
+    <string name="tv_not_found">Приложение ТВ-каналов не найдено</string>
+
+    <string name="setting_anim">Анимации системы</string>
+    <string name="setting_anim_desc">Без анимаций меню заметно отзывчивее</string>
+    <string name="anim_off">Выкл (быстро)</string>
+    <string name="anim_05">0.5x</string>
+    <string name="anim_10">1.0x</string>
+    <string name="anim_applying">Применяю скорость анимаций...</string>
+    <string name="anim_applied_fmt">Анимации: %1$s</string>
+
+    <string name="setting_check_adb">Локальная отладка</string>
+    <string name="setting_check_adb_desc">Проверить разрешение для заморозки приложений</string>
+    <string name="check_label">Проверить</string>
+    <string name="adb_connecting">Подключаюсь... (подтвердите окно на экране ТВ, если появится)</string>
+    <string name="adb_ok">Локальное управление работает</string>
+
+    <string name="setting_clean_ram">Очистить фоновые процессы</string>
+    <string name="setting_clean_ram_desc">Освобождает память, закрывая неактивные приложения</string>
+    <string name="run_label">Запустить</string>
+
+    <string name="setting_restore_stock">Вернуть экран Google TV</string>
+    <string name="setting_restore_stock_desc">Включает стандартный лаунчер Google обратно</string>
+    <string name="enable_label">Включить</string>
+    <string name="restore_dialog_title">Вернуть экран Google TV?</string>
+    <string name="restore_dialog_msg">Стандартный лаунчер Google TV и рекомендации будут снова включены.</string>
+    <string name="restore_cancel">Отмена</string>
+    <string name="restore_done">Google TV включён. Открываю выбор главного экрана...</string>
+
+    <string name="sys_all">Все настройки Android TV</string>
+    <string name="sys_wifi">Wi-Fi и сеть</string>
+    <string name="sys_bt">Bluetooth и пульт</string>
+    <string name="sys_display">Экран и изображение</string>
+    <string name="sys_apps">Приложения Android</string>
+    <string name="sys_dev">Для разработчиков</string>
+    <string name="sys_open_failed">Не удалось открыть системные настройки</string>
+
+    <string name="state_on">Вкл</string>
+    <string name="state_off">Выкл</string>
+
+    <!-- Сообщения локального ADB -->
+    <string name="adb_err_empty_cmd">Пустая команда</string>
+    <string name="adb_err_bad_pkg">Некорректное имя пакета</string>
+    <string name="adb_err_rejected">Отладка отклонена телевизором</string>
+    <string name="adb_err_auth_failed">Не удалось авторизоваться в локальной отладке</string>
+    <string name="adb_err_unexpected_fmt">Неожиданный ответ ADB: 0x%1$s</string>
+    <string name="adb_err_prompt">Подтвердите запрос отладки на экране ТВ и повторите</string>
+    <string name="adb_err_unavailable_fmt">Локальная отладка недоступна (порт %1$d): %2$s</string>
+    <string name="adb_err_generic_fmt">Ошибка ADB: %1$s</string>
+</resources>

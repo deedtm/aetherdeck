@@ -1,0 +1,155 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">AetherDeck</string>
+    <string name="title_freeze">App Freezer</string>
+    <string name="title_settings">Settings</string>
+
+    <!-- Home screen -->
+    <string name="btn_freeze">Freeze</string>
+    <string name="btn_clean_ram">Clean RAM</string>
+    <string name="btn_settings">Settings</string>
+    <string name="btn_refresh">Refresh</string>
+    <string name="btn_back">Back</string>
+    <string name="section_favorites">Favorites</string>
+    <string name="section_other_apps">More apps</string>
+    <string name="empty_apps">No apps available</string>
+    <string name="ram_free_fmt">%1$d MB free</string>
+    <string name="launch_failed_fmt">Could not launch %1$s</string>
+    <string name="ram_cleaned_fmt">%1$d MB free (+%2$d MB)</string>
+    <string name="ram_already_clean_fmt">Memory already clean · %1$d MB</string>
+    <string name="date_format">EEE, MMM d</string>
+
+    <!-- Home app context dialog -->
+    <string name="action_pin">Pin to Favorites</string>
+    <string name="action_unpin">Remove from Favorites</string>
+    <string name="action_move_left">Move left</string>
+    <string name="action_move_right">Move right</string>
+    <string name="action_hide">Hide from Home</string>
+    <string name="action_force_stop">Force stop</string>
+    <string name="action_freeze">Freeze (disable)</string>
+    <string name="action_app_info">App info</string>
+    <string name="action_uninstall">Uninstall</string>
+    <string name="toast_hidden">Hidden (restore anytime in Settings)</string>
+    <string name="toast_stopping_fmt">Stopping %1$s...</string>
+    <string name="toast_stopped_fmt">Stopped: %1$s</string>
+    <string name="toast_freezing_fmt">Freezing %1$s...</string>
+    <string name="toast_frozen_fmt">Frozen: %1$s</string>
+
+    <!-- App Freezer -->
+    <string name="tab_disabled_fmt">Disabled (%1$d)</string>
+    <string name="tab_user_fmt">User APKs (%1$d)</string>
+    <string name="tab_system_fmt">System (%1$d)</string>
+    <string name="freeze_hint">OK to disable or enable  ·  Hold OK for more actions</string>
+    <string name="freeze_loading">Loading apps...</string>
+    <string name="freeze_protected">Protected system component</string>
+    <string name="freeze_enabling_fmt">Enabling %1$s... (approve local debugging prompt on TV if shown)</string>
+    <string name="freeze_disabling_fmt">Disabling %1$s... (approve local debugging prompt on TV if shown)</string>
+    <string name="freeze_enabled_fmt">Enabled: %1$s</string>
+    <string name="freeze_disabled_fmt">Disabled: %1$s</string>
+    <string name="action_launch">Launch</string>
+    <string name="action_enable_back">Enable again</string>
+    <string name="badge_system">system</string>
+    <string name="badge_off">off</string>
+    <string name="badge_on">on</string>
+
+    <!-- Settings -->
+    <string name="settings_section_appearance">Appearance</string>
+    <string name="settings_section_tv">TV &amp; Performance</string>
+    <string name="settings_section_system">Android System</string>
+
+    <string name="setting_language">Language</string>
+    <string name="setting_language_desc">Interface language for AetherDeck</string>
+    <string name="lang_system">System</string>
+    <string name="lang_en">English</string>
+    <string name="lang_ru">Русский</string>
+
+    <string name="setting_font_scale">Font size</string>
+    <string name="setting_font_scale_desc">Adjusts text size across all screens</string>
+    <string name="font_small">Small</string>
+    <string name="font_normal">Normal</string>
+    <string name="font_large">Large</string>
+    <string name="font_xlarge">Extra large</string>
+
+    <string name="setting_grid_cols">Grid columns</string>
+    <string name="setting_grid_cols_desc">Number of app tiles per row</string>
+
+    <string name="setting_tile_size">Tile size</string>
+    <string name="setting_tile_size_desc">Compact tiles fit more apps on screen</string>
+    <string name="tile_compact">Compact</string>
+    <string name="tile_medium">Medium</string>
+    <string name="tile_large">Large</string>
+
+    <string name="setting_theme">Background</string>
+    <string name="setting_theme_desc">Surface tone behind app cards</string>
+    <string name="theme_graphite">Graphite</string>
+    <string name="theme_night">Night</string>
+    <string name="theme_oled">OLED Black</string>
+    <string name="theme_warm">Warm Dark</string>
+
+    <string name="setting_clock">Clock &amp; date</string>
+    <string name="setting_clock_desc">Show time in the top bar</string>
+    <string name="setting_ram">Free RAM readout</string>
+    <string name="setting_ram_desc">Show available memory next to the date</string>
+    <string name="setting_labels">App labels</string>
+    <string name="setting_labels_desc">Show names under app tiles on Home</string>
+    <string name="setting_show_all">More apps section</string>
+    <string name="setting_show_all_desc">Show non-favorite APKs below Favorites</string>
+    <string name="setting_hidden">Hidden apps</string>
+    <string name="setting_hidden_desc">Restore hidden APKs to the Home screen</string>
+    <string name="hidden_empty">No hidden apps</string>
+    <string name="hidden_dialog_title">Hidden apps (select to restore)</string>
+    <string name="hidden_restored_fmt">Restored: %1$s</string>
+
+    <string name="setting_tv_channels">Live TV &amp; inputs</string>
+    <string name="setting_tv_channels_desc">Enables on launch and auto-freezes when you return Home</string>
+    <string name="tv_open_label">Open</string>
+    <string name="tv_enabling">Opening Live TV...</string>
+    <string name="tv_not_found">Live TV app not found on this device</string>
+
+    <string name="setting_anim">System animations</string>
+    <string name="setting_anim_desc">Turning animations off speeds up low-RAM TVs</string>
+    <string name="anim_off">Off (fast)</string>
+    <string name="anim_05">0.5x</string>
+    <string name="anim_10">1.0x</string>
+    <string name="anim_applying">Applying animation speed...</string>
+    <string name="anim_applied_fmt">Animations: %1$s</string>
+
+    <string name="setting_check_adb">Local debugging</string>
+    <string name="setting_check_adb_desc">Test authorization required for freezing apps</string>
+    <string name="check_label">Check</string>
+    <string name="adb_connecting">Connecting... (approve the TV prompt if it appears)</string>
+    <string name="adb_ok">Local ADB control is working</string>
+
+    <string name="setting_clean_ram">Clean background processes</string>
+    <string name="setting_clean_ram_desc">Frees memory by stopping inactive cached apps</string>
+    <string name="run_label">Run</string>
+
+    <string name="setting_restore_stock">Restore stock launcher</string>
+    <string name="setting_restore_stock_desc">Re-enables the default Google/Android TV home screen</string>
+    <string name="enable_label">Enable</string>
+    <string name="restore_dialog_title">Restore Google TV Home?</string>
+    <string name="restore_dialog_msg">The default Android TV launcher and recommendations will be enabled again.</string>
+    <string name="restore_cancel">Cancel</string>
+    <string name="restore_done">Stock launcher enabled. Opening home picker...</string>
+
+    <string name="sys_all">All Android TV settings</string>
+    <string name="sys_wifi">Wi-Fi &amp; network</string>
+    <string name="sys_bt">Bluetooth &amp; remote</string>
+    <string name="sys_display">Display &amp; picture</string>
+    <string name="sys_apps">Android apps</string>
+    <string name="sys_dev">Developer options</string>
+    <string name="sys_open_failed">Could not open system settings</string>
+
+    <string name="state_on">On</string>
+    <string name="state_off">Off</string>
+
+    <!-- Local ADB client messages -->
+    <string name="adb_err_empty_cmd">Empty command</string>
+    <string name="adb_err_bad_pkg">Invalid package name</string>
+    <string name="adb_err_rejected">Local debugging was rejected by the TV</string>
+    <string name="adb_err_auth_failed">Could not authorize local debugging</string>
+    <string name="adb_err_unexpected_fmt">Unexpected ADB response: 0x%1$s</string>
+    <string name="adb_err_prompt">Approve the debugging prompt on the TV screen and try again</string>
+    <string name="adb_err_unavailable_fmt">Local debugging unavailable (port %1$d): %2$s</string>
+    <string name="adb_err_generic_fmt">ADB error: %1$s</string>
+</resources>

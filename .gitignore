@@ -1,0 +1,9 @@
+build/
+keystore.jks
+*.jks
+*.keystore
+*.apk
+.DS_Store
+.idea/
+*.iml
+local.properties
