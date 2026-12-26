@@ -20,14 +20,15 @@ jobs:
           distribution: temurin
           java-version: "17"
 
-      - name: Set up Android SDK
-        uses: android-actions/setup-android@v3
-
-      - name: Install Android build-tools and platform
-        run: sdkmanager "build-tools;35.0.0" "platforms;android-35"
-
       - name: Run unit tests and build APK
-        run: ./build.sh --test
+        run: |
+          SDK="${ANDROID_HOME:-/usr/local/lib/android/sdk}"
+          export ANDROID_HOME="$SDK"
+          export ANDROID_SDK_ROOT="$SDK"
+          if [ -z "$(ls -A "$SDK/build-tools" 2>/dev/null)" ] || [ -z "$(ls -A "$SDK/platforms" 2>/dev/null)" ]; then
+            "$SDK/cmdline-tools/latest/bin/sdkmanager" "build-tools;35.0.0" "platforms;android-35"
+          fi
+          ./build.sh --test
 
       - name: Upload APK artifact
         uses: actions/upload-artifact@v4
